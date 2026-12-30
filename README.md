@@ -185,7 +185,7 @@ Any feedback is greatly appreciated.
 | 🇸🇴 Somalia | ![Pending](https://img.shields.io/badge/Pending-FFD700) | ![Pending](https://img.shields.io/badge/Pending-FFD700) |
 | 🇸🇸 South Sudan | ![Pending](https://img.shields.io/badge/Pending-FFD700) | ![Pending](https://img.shields.io/badge/Pending-FFD700) |
 | 🇸🇩 Sudan | ![Pending](https://img.shields.io/badge/Pending-FFD700) | ![Pending](https://img.shields.io/badge/Pending-FFD700) |
-| 🇹🇿 Tanzania | ![In Progress](https://img.shields.io/badge/In%20Progress-1E90FF)  | ![Pending](https://img.shields.io/badge/Pending-FFD700) |
+| 🇹🇿 Tanzania | ![Done](https://img.shields.io/badge/Done-32CD32)  | ![Pending](https://img.shields.io/badge/Pending-FFD700) |
 | 🇺🇬 Uganda | ![Pending](https://img.shields.io/badge/Pending-FFD700) | ![Pending](https://img.shields.io/badge/Pending-FFD700) |
 | 🇹🇿 Zanzibar | ![Pending](https://img.shields.io/badge/Pending-FFD700) | ![Pending](https://img.shields.io/badge/Pending-FFD700) |
 | 🇦🇴 Angola | ![Pending](https://img.shields.io/badge/Pending-FFD700) | ![Pending](https://img.shields.io/badge/Pending-FFD700) |
