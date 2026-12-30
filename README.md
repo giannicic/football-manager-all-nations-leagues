@@ -69,17 +69,20 @@ Any feedback is greatly appreciated.
 - Kuwait M (Kuwaiti First Division and Above)
 - Russia W (Russian Women's Football Championship Only)
 - Luxembourg M (Luxembourg First Division and Above)
+- Greece W (Greek Women's Second Division and Above)
+- Guatemala M (Primera División de Ascenso Guatemala and Above)
+- Tanzania M (Tanzanian Championship and Above)
+- Panama M (Liga Nacional de Ascenso Panama and Above)
 
 # In Progress
 
-- Greece W
-- Guatemala M
-- Tanzania M
-- Panama M
+- El Salvador M
+- Malta M
+
 
 # Overall Status
 
-🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ 17% (65/374)
+🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ 18% (69/374)
 
 # Extras
 
@@ -209,11 +212,11 @@ Any feedback is greatly appreciated.
 | 🇺🇸 United States | ![Provided](https://img.shields.io/badge/Provided-00AA00) | ![Provided](https://img.shields.io/badge/Provided-00AA00) |
 | 🇧🇿 Belize | ![Pending](https://img.shields.io/badge/Pending-FFD700) | ![Pending](https://img.shields.io/badge/Pending-FFD700) |
 | 🇨🇷 Costa Rica | ![Done](https://img.shields.io/badge/Done-32CD32) | ![Pending](https://img.shields.io/badge/Pending-FFD700) |
-| 🇸🇻 El Salvador | ![Pending](https://img.shields.io/badge/Pending-FFD700) | ![Pending](https://img.shields.io/badge/Pending-FFD700) |
-| 🇬🇹 Guatemala | ![In Progress](https://img.shields.io/badge/In%20Progress-1E90FF)  | ![Pending](https://img.shields.io/badge/Pending-FFD700) |
+| 🇸🇻 El Salvador | ![In Progress](https://img.shields.io/badge/In%20Progress-1E90FF) | ![Pending](https://img.shields.io/badge/Pending-FFD700) |
+| 🇬🇹 Guatemala | ![Done](https://img.shields.io/badge/Done-32CD32) | ![Pending](https://img.shields.io/badge/Pending-FFD700) |
 | 🇭🇳 Honduras | ![Done](https://img.shields.io/badge/Done-32CD32) | ![Pending](https://img.shields.io/badge/Pending-FFD700) |
 | 🇳🇮 Nicaragua | ![Pending](https://img.shields.io/badge/Pending-FFD700) | ![Pending](https://img.shields.io/badge/Pending-FFD700) |
-| 🇵🇦 Panama | ![In Progress](https://img.shields.io/badge/In%20Progress-1E90FF)  | ![Pending](https://img.shields.io/badge/Pending-FFD700) |
+| 🇵🇦 Panama | ![Done](https://img.shields.io/badge/Done-32CD32) | ![Pending](https://img.shields.io/badge/Pending-FFD700) |
 | 🇦🇮 Anguilla | ![Pending](https://img.shields.io/badge/Pending-FFD700) | ![Pending](https://img.shields.io/badge/Pending-FFD700) |
 | 🇦🇬 Antigua and Barbuda | ![Pending](https://img.shields.io/badge/Pending-FFD700) | ![Pending](https://img.shields.io/badge/Pending-FFD700) |
 | 🇦🇼 Aruba | ![Pending](https://img.shields.io/badge/Pending-FFD700) | ![Pending](https://img.shields.io/badge/Pending-FFD700) |
@@ -301,7 +304,7 @@ Any feedback is greatly appreciated.
 | 🇬🇪 Georgia | ![Pending](https://img.shields.io/badge/Pending-FFD700) | ![Pending](https://img.shields.io/badge/Pending-FFD700) |
 | 🇩🇪 Germany | ![Provided](https://img.shields.io/badge/Provided-00AA00) | ![Provided](https://img.shields.io/badge/Provided-00AA00) |
 | 🇬🇮 Gibraltar | ![Provided](https://img.shields.io/badge/Provided-00AA00) | ![Pending](https://img.shields.io/badge/Pending-FFD700) |
-| 🇬🇷 Greece | ![Provided](https://img.shields.io/badge/Provided-00AA00) | ![In Progress](https://img.shields.io/badge/In%20Progress-1E90FF)  |
+| 🇬🇷 Greece | ![Provided](https://img.shields.io/badge/Provided-00AA00) | ![Done](https://img.shields.io/badge/Done-32CD32) |
 | 🇭🇺 Hungary | ![Provided](https://img.shields.io/badge/Provided-00AA00) | ![Pending](https://img.shields.io/badge/Pending-FFD700) |
 | 🇮🇸 Iceland | ![Done LL](https://img.shields.io/badge/Done%20LL-32CD32) | ![Done](https://img.shields.io/badge/Done-32CD32) |
 | 🇮🇱 Israel | ![Provided](https://img.shields.io/badge/Provided-00AA00) | ![Pending](https://img.shields.io/badge/Pending-FFD700) |
@@ -312,7 +315,7 @@ Any feedback is greatly appreciated.
 | 🇱🇮 Liechtenstein | ![Pending](https://img.shields.io/badge/Pending-FFD700) | ![Pending](https://img.shields.io/badge/Pending-FFD700) |
 | 🇱🇹 Lithuania | ![Provided](https://img.shields.io/badge/Provided-00AA00) | ![Pending](https://img.shields.io/badge/Pending-FFD700) |
 | 🇱🇺 Luxembourg | ![Done](https://img.shields.io/badge/Done-32CD32) | ![Pending](https://img.shields.io/badge/Pending-FFD700) |
-| 🇲🇹 Malta | ![Pending](https://img.shields.io/badge/Pending-FFD700) | ![Pending](https://img.shields.io/badge/Pending-FFD700) |
+| 🇲🇹 Malta | ![In Progress](https://img.shields.io/badge/In%20Progress-1E90FF) | ![Pending](https://img.shields.io/badge/Pending-FFD700) |
 | 🇲🇩 Moldova | ![Done](https://img.shields.io/badge/Done-32CD32) | ![Pending](https://img.shields.io/badge/Pending-FFD700) |
 | 🇲🇪 Montenegro | ![Done](https://img.shields.io/badge/Done-32CD32) | ![Pending](https://img.shields.io/badge/Pending-FFD700) |
 | 🇳🇱 Netherlands | ![Provided](https://img.shields.io/badge/Provided-00AA00) | ![Done](https://img.shields.io/badge/Done-32CD32) |
